@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Poke API - Parcial</title>
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="card__header">
+            <div class="card__top-left">
+                <button class="card__mini-btn" onclick="mostrarFavs()">PokeFavs</button>
+            </div>
+            <h1 class="card__heading" id="pokemonNameHeading">Pokemon Name</h1>
+            <button class="card__fav-button" id="favBtn" onclick="guardarFavorito()">♥</button>
+        </div>
+
+
+        <img id="pokemonSprite" src="" class="card__image">
+
+        <ul class="card__paragraph">
+            <li id="pokemonId"></li>
+            <li id="pokemonType"></li>
+            <li id="pokemonHeight"></li>
+            <li id="pokemonWeight"></li>
+        </ul>
+
+        <input type="text" id="pokemonName" class="textbox" placeholder="Ingrese Nombre">
+
+        <div class="buttons">
+            <button class="button card__button card__button--secondary" id="limpiarBtn" type="button"
+                onclick="limpiarPantalla()">
+                Limpiar
+            </button>
+            <button class="button card__button card__button--primary" type="button" id="buscarBtn"
+                onclick="fetchdata()">
+                Buscar
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Ventana flotante para favoritos -->
+    <div id="favsVentana" class="ventana-favs" style="display: none;">
+        <h2 class="ventana-favs__titulo">Favoritos</h2>
+        <div id="listaFavs" class="lista-favs"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+</html>
